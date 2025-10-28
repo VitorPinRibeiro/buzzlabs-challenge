@@ -64,6 +64,16 @@ In another terminal, get the frontend running on http://localhost:8280/ by typin
 
 which considers a project-wide installation of shadow-cljs for improved modularity.
 
+## Important files
+
+Frontend file at: `/src/cljs/buzzlabs-challenge/frontend.cljs`.
+
+Backend's starting point file at: `/src/clj/buzzlabs-challenge/backend.clj`.
+
+Backend's code for interacting with the Datomic database at: `/src/clj/buzzlabs-challenge/db/database.clj`.
+
+Datomic's schema definition at: `/src/clj/buzzlabs-challenge/db/schema.clj`.
+
 ## License
 
 This program and the accompanying materials are made available under the

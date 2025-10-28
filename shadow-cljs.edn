@@ -1,0 +1,22 @@
+{:source-paths ["src/cljs"]
+
+ :dependencies [[reagent "1.1.0"]
+                [cljs-http "0.1.46"]
+                [org.clojure/core.async "1.5.648"]]
+
+ :dev-http {8280 {:root "resources/public"
+                  :host "0.0.0.0"
+                  :proxy {"/api" {:target "http://localhost:3000"
+                                  :change-origin true}}}}
+
+ :builds {:app {:target     :browser
+                :output-dir "resources/public/js/out"
+                :asset-path "/js/out"
+                :modules    {:main {:init-fn buzzlabs-challenge.frontend/init}}
+                :devtools   {:http-root "resources/public"
+                             :http-port 8280
+                             :host "0.0.0.0"}
+                :js-options {:resolve {"process" {:target :global :global "process"}}}
+                :npm-deps {:process "^0.11.10"
+                           :react "^18.2.0"
+                           :react-dom "^18.2.0"}}}}
